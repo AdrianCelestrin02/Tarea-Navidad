@@ -1,9 +1,6 @@
-# 🎄 Árbol de Navidad Pixel Art (React)
+#  Árbol de Navidad Pixel Art (React)
 
 Aplicación hecha con **React** que muestra un árbol de Navidad formado por cuadraditos (estilo pixel art). Al pulsar el botón **MAGIA** se encienden las luces del árbol, que cambian de color y parpadean. Al pulsarlo otra vez, se apagan.
-
-Repositorio: <https://github.com/AdrianCelestrin02/Tarea-Navidad>
-
 ---
 
 ## Cómo funciona
